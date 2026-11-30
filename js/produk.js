@@ -291,16 +291,16 @@ window.VerkoopProducts = [
     { id: 18, name: "Tahu Aci", price: 4000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Tahuaci.jpg", partner: "Aynun", description: "Tahu dengan isian adonan aci yang gurih dan kenyal, digoreng hingga renyah di luar, cocok dinikmati sebagai camilan hangat." },
     { id: 19, name: "Mineral Cup Indosari", price: 500, category: "Minuman", icon: "bi-cup-straw", image: "../assets/images/produk/Mineralindosari.jpg", partner: "", description: "Air minum dalam kemasan gelas yang praktis untuk kebutuhan minum sehari-hari." },
     { id: 20, name: "Kertas Folio", price: 8000, category: "Alat Tulis", icon: "bi-pencil", image: "../assets/images/produk/Folio.jpg", partner: "", description: "Kertas Folio untuk kebutuhan menulis." },
-    { id: 21, name: "Ayam Geprek", price: 12000, category: "Makanan Berat", icon: "bi-egg-fried", image: "", partner: "", description: "Ayam geprek dengan sambal untuk menu makan yang lezat." },
-    { id: 22, name: "Risol Mayo", price: 5000, category: "Makanan Ringan", icon: "bi-cookie", image: "", partner: "", description: "Risol renyah dengan isian mayo yang gurih." },
-    { id: 23, name: "Sosis Bakar", price: 6000, category: "Makanan Ringan", icon: "bi-basket", image: "", partner: "", description: "Sosis bakar dengan saus pilihan untuk camilan." },
-    { id: 24, name: "Tahu Isi", price: 3000, category: "Makanan Ringan", icon: "bi-cookie", image: "", partner: "", description: "Tahu goreng berisi sayuran sebagai camilan gurih." },
-    { id: 25, name: "Keripik Singkong", price: 5000, category: "Makanan Ringan", icon: "bi-basket", image: "", partner: "", description: "Keripik singkong renyah untuk teman beraktivitas." },
-    { id: 26, name: "Puding Cokelat", price: 5000, category: "Makanan Ringan", icon: "bi-cake", image: "", partner: "", description: "Puding cokelat lembut sebagai pilihan pencuci mulut." },
-    { id: 27, name: "Teh Lemon", price: 5000, category: "Minuman", icon: "bi-cup-straw", image: "", partner: "", description: "Minuman teh dengan rasa lemon yang segar." },
-    { id: 28, name: "Kopi Hitam", price: 5000, category: "Minuman", icon: "bi-cup-straw", image: "", partner: "", description: "Kopi hitam untuk menemani waktu istirahat." },
-    { id: 29, name: "Roti Cokelat", price: 5000, category: "Makanan Ringan", icon: "bi-cake", image: "", partner: "", description: "Roti lembut dengan isian cokelat untuk camilan." },
-    { id: 30, name: "Susu UHT", price: 5000, category: "Minuman", icon: "bi-cup", image: "", partner: "", description: "Susu UHT praktis untuk menemani aktivitas harian." }
+    { id: 21, name: "Gabin", price: 3000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Gabin.jpg", partner: "", description: "Gabin dengan isian yang gurih." },
+    { id: 22, name: "Pentolaci", price: 4000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Pentolaci.jpg", partner: "", description: "Pentol aci ini memiliki ciri khas tekstur yang kenyal, rasa gurih yang ringan." },
+    { id: 23, name: "Rotibakar", price: 4000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Rotibakar.jpg", partner: "", description: "Roti bakar dengan beroles mentega dengan cita rasa gurih dan manis yang nikmat." },
+    { id: 24, name: "Sosiskrispi", price: 3000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Sosiskrispi.jpg", partner: "", description: "Sosis krispi yang renyah dan gurih." },
+    { id: 25, name: "Terangbulan", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Terangbulan.jpg", partner: "", description: "Terang bulan lembut dengan cita rasa manis dan beragam isian lezat untuk camilan." },
+    { id: 26, name: "Aoka", price: 3000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Aoka.jpg", partner: "", description: "Roti lembut dengan rasa manis, cocok untuk sarapan ringan atau cemilan." },
+    { id: 27, name: "Jetz", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Jetz.jpg", partner: "", description: "Camilan stik atau biskuit renyah dengan rasa gurih, praktis untuk dibawa." },
+    { id: 28, name: "Gopotato", price: 500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Gopotato.jpg", partner: "", description: "Cemilan berbahan kentang dengan tekstur renyah dan rasa gurih." },
+    { id: 29, name: "Siip", price: 500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Siip.jpg",  partner: "", description:" Camilan dengan pilihan rasa yang cocok untuk ngemil." },
+    { id: 30, name: "Slaiolei", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Slaiolei.jpg", partner: "", description: "Biskuit sandwich dengan isian selai buah yang manis ." }
 ];
 products = window.VerkoopProducts;
 filteredProducts = [...products];
