@@ -4,21 +4,20 @@
 
 .partner-section {
     width: 100%;
-    padding: 35px 0 40px;
+    padding: var(--section-spacing) 0;
     box-sizing: border-box;
-
     background: var(--color-page-background);
 }
 
 /* Container */
 
 .partner-container {
-    width: 92%;
-    max-width: 1200px;
+    width: var(--container-width);
+    max-width: var(--container-max-width);
 
     margin: 0 auto;
 
-    padding: 40px 55px;
+    padding: var(--space-6) var(--space-7);
 
     background: linear-gradient(
         105deg,
@@ -27,7 +26,7 @@
         var(--color-secondary) 100%
     );
 
-    border-radius: 12px;
+    border-radius: var(--radius-card);
 
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
 
@@ -41,7 +40,7 @@
     align-items: center;
     justify-content: space-between;
 
-    gap: 35px;
+    gap: var(--space-6);
 }
 
 /* =================================
@@ -79,8 +78,6 @@
     color: var(--color-white);
 
     font-size: clamp(24px, 3.2vw, 34px);
-    font-weight: 800;
-
     line-height: 1.25;
 
     margin: 0 0 10px;
@@ -93,10 +90,8 @@
 
     color: var(--color-white);
 
-    font-size: 14px;
-    font-weight: 600;
-
-    line-height: 1.45;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
 
     margin: 0;
 }
@@ -124,7 +119,7 @@
 
     text-decoration: none;
 
-    transition: .3s ease;
+    transition: 0.3s ease;
 }
 
 .partner-button i {
@@ -150,16 +145,11 @@
 @media (max-width: 768px) {
 
     .partner-container {
-        width: 90%;
-        padding: 30px;
+        padding: var(--space-5);
     }
 
     .partner-content {
-        gap: 20px;
-    }
-
-    .partner-text h2 {
-        font-size: 23px;
+        gap: var(--space-5);
     }
 
     .partner-text p {
@@ -174,14 +164,14 @@
 
 }
 
-@media (max-width: 550px) {
+@media (max-width: 600px) {
 
     .partner-section {
-        padding: 25px 0 35px;
+        padding: var(--section-spacing-mobile) 0;
     }
 
     .partner-container {
-        padding: 28px 22px;
+        padding: var(--space-5);
     }
 
     .partner-content {
@@ -189,12 +179,8 @@
         align-items: flex-start;
     }
 
-    .partner-text h2 {
-        font-size: 24px;
-    }
-
     .partner-text p {
-        font-size: 13px;
+        font-size: 10px;
     }
 
     .partner-button {

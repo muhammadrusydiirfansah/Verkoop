@@ -9,6 +9,28 @@
     --color-text: #222222;
     --color-text-muted: #777b8c;
     --color-border: #e4e6ef;
+
+    --font-body: "Poppins", Arial, sans-serif;
+    --font-heading: "Inter", Arial, sans-serif;
+    --font-size-body: 14px;
+    --font-size-small: 12px;
+    --font-size-section-title: clamp(24px, 2.2vw, 32px);
+    --font-weight-body: 500;
+    --font-weight-heading: 700;
+    --line-height-body: 1.5;
+
+    --container-width: 92%;
+    --container-max-width: 1200px;
+    --section-spacing: 48px;
+    --section-spacing-mobile: 32px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --radius-card: 12px;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.1);
+    --shadow-card-hover: 0 7px 18px rgba(16, 27, 97, 0.1);
 }
 
 body,
@@ -24,8 +46,8 @@ li,
 td,
 th,
 small {
-    font-family: "Poppins", Arial, sans-serif;
-    font-weight: 500;
+    font-family: var(--font-body);
+    font-weight: var(--font-weight-body);
 }
 
 h1,
@@ -34,7 +56,7 @@ h3,
 h1 *,
 h2 *,
 h3 * {
-    font-family: "Inter", Arial, sans-serif;
+    font-family: var(--font-heading);
 }
 
 h1,
@@ -46,7 +68,7 @@ h2,
 h2 *,
 h3,
 h3 * {
-    font-weight: 700;
+    font-weight: var(--font-weight-heading);
 }
 
 .main-header .brand,
@@ -59,7 +81,7 @@ h3 * {
 .footer-navigation a,
 .footer-contact a,
 .footer-contact span {
-    font-family: "Inter", Arial, sans-serif;
+    font-family: var(--font-heading);
 }
 
 button,
@@ -97,9 +119,8 @@ button,
 .filter-box select option,
 .category-heading h2,
 .category-title h3,
-.category-name,
-.category-more {
-    font-family: "Inter", Arial, sans-serif;
+.category-name {
+    font-family: var(--font-heading);
 }
 
 .bi,

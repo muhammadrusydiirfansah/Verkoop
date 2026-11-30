@@ -4,6 +4,27 @@ body {
     overflow-x: hidden;
 }
 
+html.home-page {
+    scroll-behavior: smooth;
+}
+
+html.home-page #tentang,
+html.home-page #kategori,
+html.home-page #struktur {
+    scroll-margin-top: 90px;
+}
+
+body.home-page {
+    margin: 0;
+    padding: 0;
+}
+
+html.home-page a:focus-visible,
+html.home-page button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
 img,
 svg,
 video,
@@ -29,16 +50,13 @@ article,
     padding: 0;
 
     background: transparent;
-    transition: background 0.3s ease,
-        box-shadow 0.3s ease,
-        padding 0.3s ease;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 
 .main-header.scrolled {
     background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(25px);
-    padding: 0;
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -57,7 +75,6 @@ article,
 .header-container {
     width: 95%;
     max-width: 1200px;
-    margin-right: auto;
     margin: 6px auto;
 
     display: flex;
@@ -167,6 +184,11 @@ article,
 
 .nav-toggle {
     display: none;
+}
+
+html.home-page .header-container,
+html.home-page .header-info-container {
+    width: var(--container-width);
 }
 
 @media (max-width: 768px) {

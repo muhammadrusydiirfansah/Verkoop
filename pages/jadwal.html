@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jadwal Penjaga | Verkoop</title>
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <link rel="stylesheet" href="../css/header.css">
@@ -62,10 +63,10 @@
 
                 </div>
             </div>
-
             <!-- Bagian tabel -->
             <div class="schedule-content">
                 <div class="schedule-container">
+                    <div id="schedule-empty" hidden></div>
 
                     <div class="schedule-table-wrapper">
 
@@ -85,10 +86,6 @@
 
                         </table>
 
-                        <p class="schedule-empty" id="schedule-empty" hidden>
-                            Jadwal penjaga tidak ditemukan.
-                        </p>
-
                     </div>
 
                 </div>
@@ -100,6 +97,7 @@
     <div id="footer"></div>
     <div id="whatsapp"></div>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../js/jadwal.js">
     </script>
 

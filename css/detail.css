@@ -33,9 +33,7 @@ body {
 }
 
 .detail-hero .detail-container {
-    position: absolute;
-    left: 4%;
-    bottom: 28px;
+    margin-top: 28px;
 }
 
 .detail-back {

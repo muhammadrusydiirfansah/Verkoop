@@ -33,18 +33,16 @@ function initMobileNavigation() {
 
     if (!toggle || !navigation) return;
 
-    const closeMenu = () => {
-        navigation.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.setAttribute('aria-label', 'Buka menu navigasi');
-        toggle.querySelector('i').className = 'bi bi-list';
-    };
-
-    toggle.addEventListener('click', () => {
-        const isOpen = navigation.classList.toggle('open');
+    const setMenuOpen = (isOpen) => {
+        navigation.classList.toggle('open', isOpen);
         toggle.setAttribute('aria-expanded', String(isOpen));
         toggle.setAttribute('aria-label', isOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
         toggle.querySelector('i').className = isOpen ? 'bi bi-x-lg' : 'bi bi-list';
+    };
+    const closeMenu = () => setMenuOpen(false);
+
+    toggle.addEventListener('click', () => {
+        setMenuOpen(!navigation.classList.contains('open'));
     });
 
     navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));

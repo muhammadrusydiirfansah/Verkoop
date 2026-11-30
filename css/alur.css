@@ -202,7 +202,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 4px 10px;
+    padding: 5px 10px;
     border-radius: 20px;
     background: rgba(255, 255, 255, 0.25);
     color: var(--color-white);
@@ -213,8 +213,8 @@ body {
 .criteria-heading h2 {
     margin: 5px 0 0;
     color: var(--color-white);
-    font-size: 36px;
-    font-weight: 700;
+    font-size: 32px;
+    font-weight: 800;
 }
 
 /* CARD LIST */

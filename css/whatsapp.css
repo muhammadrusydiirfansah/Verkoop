@@ -21,8 +21,19 @@
     transform: translate(-50%, -50%);
 }
 
+html.home-page .whatsapp-float {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+html.home-page .whatsapp-float i {
+    position: static;
+    transform: none;
+    line-height: 1;
+}
+
 .whatsapp-float:hover {
     background-color: #1ebe5d;
-    color: var(--color-white);
     transform: scale(1.1);
 }

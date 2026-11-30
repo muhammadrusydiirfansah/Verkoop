@@ -120,8 +120,15 @@ function renderProducts() {
         productGrid.appendChild(card);
     });
 
-    emptyMessage.hidden = filteredProducts.length > 0;
-    productGrid.hidden = filteredProducts.length === 0;
+    const hasResults = filteredProducts.length > 0;
+    emptyMessage.innerHTML = hasResults
+        ? ''
+        : `<div class="alert alert-warning alert-dismissible fade show" role="alert">
+                Produk yang kamu cari tidak ditemukan.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+           </div>`;
+    emptyMessage.hidden = hasResults;
+    productGrid.hidden = !hasResults;
 
     renderPagination();
 }

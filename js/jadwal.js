@@ -163,7 +163,14 @@ function renderSchedule(data) {
         tableBody.appendChild(row);
     });
 
-    emptyMessage.hidden = data.length > 0;
+    const hasResults = data.length > 0;
+    emptyMessage.innerHTML = hasResults
+        ? ''
+        : `<div class="alert alert-warning alert-dismissible fade show" role="alert">
+                Jadwal penjaga tidak ditemukan.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+           </div>`;
+    emptyMessage.hidden = hasResults;
 }
 
 // Fitur pencarian nama dan filter hari

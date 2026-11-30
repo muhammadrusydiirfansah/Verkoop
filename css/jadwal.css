@@ -336,19 +336,6 @@ body {
     background: var(--color-primary);
 }
 
-/* Pesan jika data tidak ditemukan */
-
-.schedule-empty {
-    padding: 25px;
-    color: var(--color-text-muted);
-    text-align: center;
-    font-size: 14px;
-}
-
-.schedule-empty[hidden] {
-    display: none;
-}
-
 /* ==============================
    RESPONSIVE TABLET
 ============================== */
