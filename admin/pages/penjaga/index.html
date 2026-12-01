@@ -13,7 +13,7 @@
     <aside class="sidebar">
       <div class="brand">
         <!-- Ganti src dengan path logo kamu -->
-        <img src="../../assets/logo.png" alt="Logo Verkoop" class="brand-logo">
+        <img src="../../../assets/images/logo.png" alt="Logo Verkoop" class="brand-logo">
         <div class="brand-text">
           <strong>VERKOOP</strong>
           <small>KANTIN JURUSAN KESEHATAN</small>
@@ -21,11 +21,11 @@
       </div>
 `   
       <nav class="menu">
-        <a href="../../index.html" class="menu-item">Dashboard Admin</a>
+        <a href="../../dashboard.html" class="menu-item">Dashboard Admin</a>
         <a href="../pengguna/index.html" class="menu-item">Kelola Pengguna</a>
         <a href="../banner/index.html" class="menu-item">Kelola Banner</a>
-        <a href="../tentang/index.html" class="menu-item">Kelola Tentang</a>
-        <a href="index.html" class="menu-item active">Kelola Struktur Organisasi</a>
+        <a href="../informasi/index.html" class="menu-item">Kelola Tentang</a>
+        <a href="../struktur/index.html" class="menu-item active">Kelola Struktur Organisasi</a>
         <a href="../penjaga/index.html" class="menu-item">Kelola Jadwal Penjaga</a>
         <a href="../produk/index.html" class="menu-item">Kelola Produk</a>
         <a href="../mitra/index.html" class="menu-item">Kelola Mitra</a>
@@ -67,7 +67,7 @@
           </div>
 
           <div class="form-actions">
-            <a href="index.html" class="btn btn-dark">Batal</a>
+            <a href="../struktur/index.html" class="btn btn-dark">Batal</a>
             <button type="submit" class="btn btn-dark">Simpan</button>
           </div>
         </form>
@@ -82,7 +82,7 @@
       const data = Object.fromEntries(new FormData(this));
       console.log("Data tersimpan:", data); // ganti dengan simpan ke API / localStorage
       alert("Data struktur organisasi berhasil disimpan");
-      window.location.href = "index.html";
+      window.location.href = "../struktur/index.html";
     });
   </script>
 </body>

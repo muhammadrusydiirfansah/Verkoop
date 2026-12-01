@@ -2,7 +2,9 @@ async function loadComponent(id, file) {
     try {
         const response = await fetch(file);
         if (!response.ok) throw new Error(`Gagal memuat ${file}`);
-        document.getElementById(id).innerHTML = await response.text();
+        const container = document.getElementById(id);
+        container.innerHTML = await response.text();
+        VerkoopPaths.apply(container);
     } catch (error) {
         console.error(error);
     }
