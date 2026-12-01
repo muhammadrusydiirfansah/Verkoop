@@ -1,3 +1,4 @@
+(() => {
 async function loadComponent(id, file) {
     try {
         const response = await fetch(file);
@@ -112,3 +113,4 @@ async function loadPage() {
 }
 
 loadPage();
+})();

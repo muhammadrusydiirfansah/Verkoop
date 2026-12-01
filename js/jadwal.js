@@ -79,7 +79,7 @@ const scheduleList = [
             { name: "Kumara Hendy W." },
             { name: "Shafira Maharani A." },
             { name: "Danisha Kahfi Chilla" },
-            { name: "Laili Nur Qomari F.Z." }
+            { name: "Laili Nur Qomari F. Z." }
         ]
     },
     {
@@ -90,7 +90,7 @@ const scheduleList = [
             { name: "Dwi Novita" },
             { name: "Fanisa Riski Ayu W." },
             { name: "Jingga Adelia Nabila" },
-            { name: "Danisha Kahfi Chilia" }
+            { name: "Danisha Kahfi Chilla" }
         ]
     },
     {
@@ -115,7 +115,7 @@ const scheduleList = [
             { name: "Fanisa Riski Ayu W." },
             { name: "Jingga Adelia Nabila" },
             { name: "Laili Nur Qomari F. Z." },
-            { name: "Shafira Maharani A" }
+            { name: "Shafira Maharani A." }
         ]
     }
 ];
