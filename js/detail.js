@@ -74,8 +74,8 @@ function renderProductDetail() {
     status.classList.toggle('partner', Boolean(product.partner));
 
     const partner = document.getElementById('detail-partner');
+    partner.hidden = !product.partner;
     if (product.partner) {
-        partner.hidden = false;
         document.getElementById('detail-partner-name').textContent = product.partner;
     }
 
