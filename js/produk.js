@@ -315,9 +315,17 @@ window.VerkoopProducts = [
     { id: 35, name: "Cimory", price: 6500, category: "Minuman", icon: "bi-cup-straw", image: "../assets/images/produk/Cimory.jpg", partner: "", description: "Susu siap minum berbahan susu segar dengan rasa creamy, praktis dinikmati kapan saja.." },
     { id: 36, name: "Chitato sapi", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Citatosapi.jpg", partner: "", description: "Keripik kentang bergelombang dengan bumbu gurih rasa sapi panggang." },
     { id: 37, name: "Chocholatos", price: 3000, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Cokolatos.jpg", partner: "", description: "Camilan wafer atau stik berbalut rasa cokelat yang lezat untuk teman bersantai.." },
-    { id: 38, name: "Dilan", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Dilan.jpg", partner: "", description: "Camilan bercita rasa dengan perpaduan rasa manis." },
+    { id: 38, name: "Coklat Dilan", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Dilan.jpg", partner: "", description: "Camilan bercita rasa dengan perpaduan rasa manis." },
     { id: 39, name: "Javana", price: 3500, category: "Minuman", icon: "bi-cup-straw", image: "../assets/images/produk/Javana.jpg", partner: "", description: "Minuman teh siap minum dengan rasa teh yang ringan dan menyegarkan." },
-    { id: 40, name: "Golda", price: 3500, category: "Minuman", icon: "bi-cup-straw", image: "../assets/images/produk/Golda.jpg", partner: "", description: "Kopi susu siap minum dengan cita rasa kopi dan susu yang praktis." }
+    { id: 40, name: "Golda", price: 3500, category: "Minuman", icon: "bi-cup-straw", image: "../assets/images/produk/Golda.jpg", partner: "", description: "Kopi susu siap minum dengan cita rasa kopi dan susu yang praktis." },
+    { id: 41, name: "Nabati", price: 1500, category: "Makanan", icon: "bi-cookie", image: "../assets/images/produk/nabati.jpg", partner: "", description: "afer renyah dan ringan dengan lapisan krim yang tebal dan terasa." },
+    { id: 42, name: "kiss", price: 500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Kiss.jpg", partner: "", description: "Permen kiss berbagai aneka rasa." },
+    { id: 43, name: "Sari Gandum ", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Sarigandum.jpg", partner: "", description: "Roma sari gandum rasa kacang dan coklat." },
+    { id: 44, name: "Tipe X", price: 6000, category: "Alat tulis", icon: "bi-pencil", image: "../assets/images/produk/TipeX.jpg", partner: "", description: "TipX cair merek kenko." },
+    { id: 45, name: "Pensil", price: 3000, category: "Alat tulis", icon: "bi-pencil", image: "../assets/images/produk/Pensil.jpg", partner: "", description: "Pensil kayu merek Fabertestell." },
+    { id: 46, name: "Taiko", price: 1500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Taiko.jpg", partner: "", description: "Camilan Taiko dengan aneka rasa." },
+    { id: 48, name: "Keju cake", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Kejucake.jpg", partner: "", description: "Kue lembut dengan isian keju yang lezat." },
+    { id: 49, name: "Nextar", price: 2500, category: "Makanan Ringan", icon: "bi-cookie", image: "../assets/images/produk/Nextar.jpg", partner: "", description: "Kue lembut dengan isian slai." }
 ];
 products = window.VerkoopProducts;
 filteredProducts = [...products];
