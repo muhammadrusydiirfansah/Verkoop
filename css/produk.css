@@ -34,7 +34,7 @@ body {
 
 .product-container {
     width: 94%;
-    max-width: 1250px;
+    max-width: var(--container-max-width);
     margin: 0 auto;
 }
 
@@ -54,7 +54,7 @@ body {
     justify-content: flex-end;
     align-items: center;
     gap: 10px;
-    margin-top: 12px;
+    margin-top: 28px;
 }
 
 .product-search {

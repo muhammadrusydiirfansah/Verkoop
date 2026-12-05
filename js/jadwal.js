@@ -7,15 +7,10 @@ async function loadComponent(id, file) {
             throw new Error(`Gagal memuat ${file}: ${response.status}`);
         }
 
-        let html = await response.text();
-
-        // Menyesuaikan lokasi aset untuk halaman di dalam folder pages
-        html = html.replace(
-            /(src|href)="assets\//g,
-            '$1="../assets/'
-        );
-
-        document.getElementById(id).innerHTML = html;
+        const html = await response.text();
+        const container = document.getElementById(id);
+        container.innerHTML = html;
+        VerkoopPaths.apply(container);
 
     } catch (error) {
         console.error(error);
@@ -84,7 +79,7 @@ const scheduleList = [
             { name: "Kumara Hendy W." },
             { name: "Shafira Maharani A." },
             { name: "Danisha Kahfi Chilla" },
-            { name: "Laili Nur Qomari F.Z." }
+            { name: "Laili Nur Qomari F. Z." }
         ]
     },
     {
@@ -95,7 +90,7 @@ const scheduleList = [
             { name: "Dwi Novita" },
             { name: "Fanisa Riski Ayu W." },
             { name: "Jingga Adelia Nabila" },
-            { name: "Danisha Kahfi Chilia" }
+            { name: "Danisha Kahfi Chilla" }
         ]
     },
     {
@@ -120,7 +115,7 @@ const scheduleList = [
             { name: "Fanisa Riski Ayu W." },
             { name: "Jingga Adelia Nabila" },
             { name: "Laili Nur Qomari F. Z." },
-            { name: "Shafira Maharani A" }
+            { name: "Shafira Maharani A." }
         ]
     }
 ];
@@ -205,9 +200,7 @@ async function loadLandingPage() {
     initHeaderScroll();
     initMobileNavigation();
 
-    const currentLink = document.querySelector(
-        '.main-nav a[href="/pages/jadwal.html"], .main-nav a[href="jadwal.html"]'
-    );
+    const currentLink = document.querySelector('.main-nav a[data-route="pages/jadwal.html"]');
 
     if (currentLink) {
         currentLink.setAttribute('aria-current', 'page');

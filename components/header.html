@@ -13,26 +13,27 @@
     </div>
 
     <div class="header-container">
-        <a href="../index.html" class="brand">
-            <img src="/assets/images/logoputih.png" alt="Logo Verkoop" class="logo-light">
-            <img src="/assets/images/logo.png" alt="Logo Verkoop" class="logo-dark">
+        <a class="brand" data-route="index.html">
+            <img alt="Logo Verkoop" class="logo-light"
+                data-asset="assets/images/logoputih.png">
+            <img alt="Logo Verkoop" class="logo-dark" data-asset="assets/images/logo.png">
             <div class="brand-teks">
                 <span class="brand-name">Verkoop</span>
                 <span class="brand-tagline">Kantin Jurusan Kesehatan</span>
             </div>
         </a>
 
-        <button class="nav-toggle" type="button" aria-label="Buka menu navigasi"
-            aria-controls="main-navigation" aria-expanded="false">
+        <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-controls="main-navigation"
+            aria-expanded="false">
             <i class="bi bi-list"></i>
         </button>
 
         <nav class="main-nav" id="main-navigation">
             <ul>
-                <li><a href="../index.html">Beranda</a></li>
-                <li><a href="../pages/jadwal.html">Jadwal Penjaga</a></li>
-                <li><a href="../pages/produk.html">Produk</a></li>
-                <li><a href="../pages/alur.html">Alur Penitipan Produk</a></li>
+                <li><a data-route="index.html">Beranda</a></li>
+                <li><a data-route="pages/jadwal.html">Jadwal Penjaga</a></li>
+                <li><a data-route="pages/produk.html">Produk</a></li>
+                <li><a data-route="pages/alur.html">Alur Penitipan Produk</a></li>
             </ul>
         </nav>
     </div>

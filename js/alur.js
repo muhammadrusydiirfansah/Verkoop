@@ -7,7 +7,9 @@ async function loadComponent(id, file) {
         }
 
         const html = await response.text();
-        document.getElementById(id).innerHTML = html;
+        const container = document.getElementById(id);
+        container.innerHTML = html;
+        VerkoopPaths.apply(container);
 
     } catch (error) {
         console.error(error);
@@ -59,9 +61,7 @@ async function loadPage() {
     initHeaderScroll();
     initMobileNavigation();
 
-    const currentLink = document.querySelector(
-        '.main-nav a[href="/pages/alur.html"], .main-nav a[href="alur.html"]'
-    );
+    const currentLink = document.querySelector('.main-nav a[data-route="pages/alur.html"]');
 
     if (currentLink) {
         currentLink.setAttribute('aria-current', 'page');

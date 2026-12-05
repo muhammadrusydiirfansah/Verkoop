@@ -7,7 +7,9 @@ async function loadComponent(id, file) {
         }
 
         const data = await response.text();
-        document.getElementById(id).innerHTML = data;
+        const container = document.getElementById(id);
+        container.innerHTML = data;
+        VerkoopPaths.apply(container);
 
     } catch (error) {
         console.error(error);
@@ -54,6 +56,7 @@ function initMobileNavigation() {
 
 async function loadLandingPage() {
     await loadComponent('header', 'components/header.html');
+
     initHeaderScroll();
     initMobileNavigation();
 

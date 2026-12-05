@@ -1,8 +1,11 @@
+(() => {
 async function loadComponent(id, file) {
     try {
         const response = await fetch(file);
         if (!response.ok) throw new Error(`Gagal memuat ${file}`);
-        document.getElementById(id).innerHTML = await response.text();
+        const container = document.getElementById(id);
+        container.innerHTML = await response.text();
+        VerkoopPaths.apply(container);
     } catch (error) {
         console.error(error);
     }
@@ -71,8 +74,8 @@ function renderProductDetail() {
     status.classList.toggle('partner', Boolean(product.partner));
 
     const partner = document.getElementById('detail-partner');
+    partner.hidden = !product.partner;
     if (product.partner) {
-        partner.hidden = false;
         document.getElementById('detail-partner-name').textContent = product.partner;
     }
 
@@ -110,3 +113,4 @@ async function loadPage() {
 }
 
 loadPage();
+})();

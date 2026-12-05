@@ -19,10 +19,10 @@ async function loadComponent(elementId, filePath) {
             throw new Error("Komponen tidak ditemukan: " + basePath + filePath);
         }
 
-        container.innerHTML = await response.text();
-
-        // Sesuaikan link dan gambar di dalam komponen dengan lokasi halaman
-        fixRelativePaths(container);
+        const template = document.createElement("template");
+        template.innerHTML = await response.text();
+        fixRelativePaths(template.content);
+        container.replaceChildren(template.content);
 
     } catch (error) {
         console.error(error);
